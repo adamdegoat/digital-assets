@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>Digital Assets</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0e13;color:#e6e9ef;
+font-family:-apple-system,Segoe UI,Roboto,sans-serif;padding:18px;max-width:760px;margin:auto}
+h1{font-size:20px;margin:6px 0 2px}.sub{color:#8a8f98;font-size:12px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+.card{background:#141922;border:1px solid #1f2630;border-radius:14px;padding:16px}
+.ctop{display:flex;justify-content:space-between;align-items:baseline}
+.asset{font-weight:800;font-size:18px}.px{color:#8a8f98;font-size:13px}
+.call{font-size:30px;font-weight:800;margin:8px 0 2px}
+.conf{color:#b7bdc8;font-size:12px;margin-bottom:12px}
+.rowlabel{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#6b7280;margin:6px 0 4px}
+.mini{width:100%;font-size:12px;border-collapse:collapse}
+.mini td{padding:3px 0;border-bottom:1px solid #1a212b}.mini td:last-child{text-align:right;color:#cfd4dd}
+.panel{background:#141922;border:1px solid #1f2630;border-radius:14px;padding:16px;margin-top:14px}
+.panel-h{font-weight:700;margin-bottom:10px}
+.scan{width:100%;font-size:12px;border-collapse:collapse}
+.scan th{text-align:left;color:#6b7280;font-weight:600;padding:4px 6px;border-bottom:1px solid #1f2630}
+.scan td{padding:6px;border-bottom:1px solid #1a212b;vertical-align:top}.ts{color:#16c784;font-family:monospace;font-size:11px}
+.note{color:#8a8f98;font-size:11px;line-height:1.6;margin-top:14px}
+</style></head><body>
+<h1>📈 Digital Assets</h1>
+<div class="sub">BTC &amp; ETH · self-improving 4-hour direction forecaster · updated 2026-06-07 17:36 SGT</div>
+<div class="cards">
+    <div class="card">
+      <div class="ctop">
+        <span class="asset">BTC</span>
+        <span class="px">$62,549</span>
+      </div>
+      <div class="call" style="color:#8a8f98">■ FLAT</div>
+      <div class="conf">50% chance up &nbsp;·&nbsp; next 24h direction (4H bar)</div>
+      <div class="rowlabel">How it's doing</div>
+      <table class="mini">
+        <tr><td>Live accuracy</td><td>gathering data…</td></tr>
+        <tr><td>Backtest (out-of-sample)</td><td>52% over 899 calls</td></tr>
+        <tr><td>Beat coin-flip (50%)?</td><td>✅</td></tr>
+        <tr><td>Beat always-up (51%)?</td><td>✅</td></tr>
+        <tr><td>Signals carrying weight</td><td>7</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ctop">
+        <span class="asset">ETH</span>
+        <span class="px">$1,635</span>
+      </div>
+      <div class="call" style="color:#8a8f98">■ FLAT</div>
+      <div class="conf">50% chance up &nbsp;·&nbsp; next 24h direction (4H bar)</div>
+      <div class="rowlabel">How it's doing</div>
+      <table class="mini">
+        <tr><td>Live accuracy</td><td>gathering data…</td></tr>
+        <tr><td>Backtest (out-of-sample)</td><td>52% over 898 calls</td></tr>
+        <tr><td>Beat coin-flip (50%)?</td><td>✅</td></tr>
+        <tr><td>Beat always-up (51%)?</td><td>✅</td></tr>
+        <tr><td>Signals carrying weight</td><td>8</td></tr>
+      </table>
+    </div></div>
+
+    <div class="panel">
+      <div class="panel-h">🔄 Scan schedule — when the brain runs</div>
+      <table class="scan">
+        <tr><th>Cycle</th><th>What it does</th><th>Last scan (SGT)</th><th>Runs</th></tr>
+        <tr><td><b>Every 4 hours</b></td><td>Predict next 4H + score the last call + re-weight signals</td>
+          <td class="ts">2026-06-07T17:36:40+08:00</td><td>1×</td></tr><tr><td><b>Daily</b></td><td>Plain-English narration + market-event scan (Claude)</td>
+          <td class="ts">—</td><td>0×</td></tr><tr><td><b>Weekly</b></td><td>Discover new signals + autopsy losing calls (Claude)</td>
+          <td class="ts">—</td><td>0×</td></tr><tr><td><b>Monthly</b></td><td>Deep meta-review: overfitting / calibration audit (Claude)</td>
+          <td class="ts">—</td><td>0×</td></tr><tr><td><b>One-time</b></td><td>Studied history to set the starting signal weights</td>
+          <td class="ts">2026-06-07T17:36:07+08:00</td><td>1×</td></tr>
+      </table>
+    </div>
+<div class="note">
+<b>How to read this:</b> each card shows the brain's call for the next 4-hour bar — <b style="color:#16c784">▲ UP</b>,
+<b style="color:#ea3943">▼ DOWN</b>, or <b>■ FLAT</b> (no edge today). The % is its confidence.
+<b>Live accuracy</b> is its real, scored track record; <b>backtest</b> is the out-of-sample study.
+It only matters if it beats <b>coin-flip</b> AND <b>always-up</b> — both shown honestly.
+Crypto direction is hard: a real edge looks like ~52–55%, not a crystal ball. It gets smarter as more calls are scored.
+</div>
+</body></html>
